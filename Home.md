@@ -5,7 +5,7 @@ Welcome to the meat of this repo. This wiki will be for any game on Roblox that 
 ## How can you contribute to this wiki?
 <ol>
 <li>Create a repo on your account, for example it could be "Roblox Badges Wiki Changes" or anything similar</li>
-<li>Clone the wiki from here onto your machine with `git clone https://github.com/RobloxBadgeGuides/Roblox-Badge-Guides.wiki.git`</li>
+<li>Clone the wiki from here onto your machine with "git clone https://github.com/RobloxBadgeGuides/Roblox-Badge-Guides.wiki.git"</li>
 <li>Make your changes locally, then push them into your repo</li>
 <li>Submit a ticket in the issue tracker and I'll review your changes and merge them whenever I have the time!</li>
 </ol>
