@@ -15,3 +15,5 @@ This is most likely due to the game's name changing. Simply submit a ticket in t
 
 ### Help! A games badges are outdated!
 Either refer to <em>How can you contribute to this wiki?</em> or submit a ticket in the issue tracker and I'll take a look at it.
+
+test
