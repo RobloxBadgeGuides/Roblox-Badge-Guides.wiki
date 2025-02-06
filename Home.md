@@ -9,3 +9,6 @@ Welcome to the meat of this repo. This wiki will be for any game on Roblox that 
 <li>Make your changes locally, then push them into your repo</li>
 <li>Submit a ticket in the issue tracker and I'll review your changes and merge them whenever I have the time!</li>
 </ol>
+
+## Help! A game that has a wiki page isn't working!
+This is most likely due to the game's name changing. Simply submit a ticket in the issue tracker and I'll fix it (probably)
