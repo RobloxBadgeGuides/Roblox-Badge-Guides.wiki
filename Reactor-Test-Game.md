@@ -1,5 +1,5 @@
 # Reactor Test Game
-## Total number of badges: 14
+## Total badges: 14
 
 ### Reactor Startup Success
 You'll most likely get this from simply playing. Just start up the reactor without it failing. <br>
