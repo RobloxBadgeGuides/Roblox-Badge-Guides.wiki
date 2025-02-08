@@ -1,4 +1,5 @@
 # NOTE: If a game links back to this page, that means there isn't currently a page for it!
+# NOTE #2: If two games have the same name, their entries will either be seperated by year or month. You'll have to navigate to these manually.
 
 Welcome to the meat of this repo. This wiki will be for any game on Roblox that has badges.
 
