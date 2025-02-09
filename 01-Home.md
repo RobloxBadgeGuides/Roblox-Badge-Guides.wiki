@@ -2,6 +2,7 @@
 # NOTE #2: If two games have the same name, their entries will either be seperated by year or month. You'll have to navigate to these manually.
 
 Welcome to the meat of this repo. This wiki will be for any game on Roblox that has badges.
+Currently maintained by Jackspajf/MonkeySoFunni
 
 ## How can you contribute to this wiki?
 <ol>
@@ -15,4 +16,4 @@ Welcome to the meat of this repo. This wiki will be for any game on Roblox that 
 This is most likely due to the game's name changing. Simply submit a ticket in the issue tracker and I'll fix it (probably).
 
 ### Help! A games badges are outdated!
-Either refer to <em>How can you contribute to this wiki?</em> or submit a ticket in the issue tracker and I'll take a look at it.
+Either refer to <em>How can you contribute to this wiki?</em> or submit a ticket in the issue tracker and I'll take a look at it, or contact me on discord, Jackspajf.
