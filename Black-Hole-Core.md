@@ -68,11 +68,11 @@ Opposite of *Nuked*. <br>
 <img src="https://tr.rbxcdn.com/180DAY-edf7d2344d7ebbe3a42811a9c13aedd1/150/150/Image/Webp/noFilter">
 
 ### Beat 90%
-Obtained by having your core live 90% longer than other cores, I recommend doing this in a experienced server once you hit level 4. Can be obtained during/with *Amazing Employee*. <br>
+Obtained by having your core live 90% longer than other cores, I recommend doing this in a experienced server once you hit level 4. Can be obtained during/with *Amazing Employee*. This badge will only get harder as time goes on. <br>
 <img src="https://tr.rbxcdn.com/180DAY-c0a70a7b5cdcd4cd5219bb8224af76cd/150/150/Image/Webp/noFilter">
 
 ### Beat 99%
-Obtained by having your core live 99% longer than other cores, I recommend doing this in a experienced server once you hit level 4. Can be obtained during/with *Amazing Employee*. <br>
+Obtained by having your core live 99% longer than other cores, I recommend doing this in a experienced server once you hit level 4. Can be obtained during/with *Amazing Employee*. This badge will only get harder as time goes on. <br>
 <img src="https://tr.rbxcdn.com/180DAY-29c312fbf8685153c08e5a1d390b2312/150/150/Image/Webp/noFilter">
 
 ### Radiation Repair
