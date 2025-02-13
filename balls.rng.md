@@ -41,7 +41,7 @@ I assume this is for playing on Phi Day, 10/31. <br>
 ## Assumed Unobtainable/Unknown
 ### horror
 Unknown. <br>
-<img src="https://tr.rbxcdn.com/180DAY-492afd92bcef72be9dcc48f00ce8a8d3/150/150/Image/Webp/noFilter">
+<img src="https://tr.rbxcdn.com/180DAY-485502d103df8d1f4572082ebc7354fa/150/150/Image/Webp/noFilter">
 
 ### badge that is unobtainable
 Unknown. <br>
@@ -49,7 +49,7 @@ Unknown. <br>
 
 ### anniversary
 Most likely was obtained from visiting the game during it's anniversary. <br>
-<img src="https://tr.rbxcdn.com/180DAY-92b895a308f2ee4e49d7d2ae2500013b/150/150/Image/Webp/noFilter">
+<img src="https://tr.rbxcdn.com/180DAY-4d1fd12c035851ff59943b582d1fe401/150/150/Image/Webp/noFilter">
 
 ### pinata basher
 Was maybe obtained during *anniversary*?. Unknown. <br>
