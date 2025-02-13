@@ -5,7 +5,6 @@ Page will be updated as guides are finished or removed.
 * sno night
 * Fisch
 * monke game
-* balls.rng
 * sans.rng and associated (probably not? although really cringe games, I might make guides for them)
 * 1/inf
 * Defusal
