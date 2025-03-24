@@ -15,5 +15,5 @@ Currently maintained by Jackspajf/MonkeySoFunni
 ## Help! A game that has a wiki page isn't working!
 This is most likely due to the game's name changing. Simply submit a ticket in the issue tracker and I'll fix it (probably).
 
-### Help! A games badges are outdated!
+### Help! A game's badges are outdated!
 Either refer to <em>How can you contribute to this wiki?</em> or submit a ticket in the issue tracker and I'll take a look at it, or contact me on discord, Jackspajf.
